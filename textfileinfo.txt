@@ -1,0 +1,41 @@
+How to use it?
+
+Open Command Prompt in your folder:(project folder)
+
+1. cd "%USERPROFILE%\OneDrive\Desktop\password-strength-tool"
+2. First time setup (shows Recovery Code once)
+   
+          py password_tool.py init  
+
+ (Set a strong password (≥60 score).
+
+Copy the Recovery Code shown on screen and save it somewhere safe (not in this folder).
+
+3. Verify anytime.
+py password_tool.py verify
+
+4.Change password (when you remember the current one)
+   py password_tool.py change
+5. Recover password (when you forget it)
+      py password_tool.py recover
+
+How to run (after unzip)
+
+cd "%USERPROFILE%\Desktop\password-strength-tool-final"
+
+# 1) Initialize (shows Recovery Code once — SAVE IT)
+py password_tool.py init
+
+# 2) Verify
+py password_tool.py verify
+
+# 3) Change (when you know current password)
+py password_tool.py change
+
+# 4) Recover (forgot password; use Recovery Code)
+py password_tool.py recover
+
+# 5) Analyze & hash
+py password_tool.py analyze -p "S3cur3!Pass"
+py password_tool.py hash -m pbkdf2
+py password_tool.py hash -m sha256
